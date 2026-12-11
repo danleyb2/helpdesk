@@ -26,7 +26,7 @@
     "express": "^4.22.3",
     "express-session": "^1.18.1",
     "http-errors": "~2.0.0",
-    "mongoose": "^8.24.7",
+    "mongoose": "^9.13.4",
     "morgan": "~1.12.1",
     "nodemailer": "^10.1.4",
     "passport": "0.7.0",
